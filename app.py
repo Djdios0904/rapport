@@ -42,7 +42,7 @@ if uploaded_file is not None:
     codes_1017 = ['1017', '1017p', '1017g', '10170']
     codes_roentgen = ['2014', '20140', '2015']
     codes_ultralyd = ['2030', '20300']
-    codes_aku = ['aku', 'akup']
+    codes_aku = ['aku', 'akup','9801']
     codes_chokboelge = ['9806', 'CB']
 
     def calculate_stats(group):
